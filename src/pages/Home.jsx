@@ -1418,11 +1418,11 @@ function Home() {
             <p>P.O. Box 26605-00100, G.P.O - Nairobi, Kenya.</p>
 
             <a
-              href="https://www.duisburgdevelopers.co.ke"
+              href="https://www.duisburgdevelopers.com"
               target="_blank"
               rel="noreferrer"
             >
-              www.duisburgdevelopers.co.ke
+              www.duisburgdevelopers.com
             </a>
           </div>
 

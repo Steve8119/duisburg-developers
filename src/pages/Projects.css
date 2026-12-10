@@ -2900,3 +2900,120 @@
     padding-bottom: 25px;
   }
 }
+
+
+/* =========================================================
+   FINAL FIX — PROJECT DETAILS MODAL SCROLLING
+   Add at the VERY BOTTOM of Projects.css
+========================================================= */
+
+/* Modal backdrop */
+.project-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 24px;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Modal window */
+.project-modal {
+  position: relative;
+  width: min(1100px, 100%);
+  max-height: 92vh;
+  max-height: 92dvh;
+  margin: auto;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior-y: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Modal content */
+.project-modal-content {
+  min-height: 0;
+  align-items: stretch;
+}
+
+/* Project image gallery */
+.project-modal-gallery {
+  min-height: 550px;
+}
+
+/* Project details */
+.project-modal-details {
+  min-height: 0;
+  overflow: visible;
+  padding-bottom: 40px;
+}
+
+/* Mobile and tablet */
+@media (max-width: 800px) {
+  .project-modal-backdrop {
+    align-items: flex-start;
+    padding: 12px;
+  }
+
+  .project-modal {
+    width: 100%;
+    max-height: calc(100vh - 24px);
+    max-height: calc(100dvh - 24px);
+    margin: 0 auto;
+    overflow-y: auto;
+    overflow-x: hidden;
+  }
+
+  .project-modal-content {
+    display: grid;
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+
+  .project-modal-gallery {
+    height: 350px;
+    min-height: 350px;
+  }
+
+  .project-modal-gallery > img {
+    height: 350px;
+    min-height: 350px;
+  }
+
+  .project-modal-details {
+    height: auto;
+    min-height: 0;
+    overflow: visible;
+    padding: 30px 25px 35px;
+  }
+}
+
+/* Small mobile screens */
+@media (max-width: 480px) {
+  .project-modal-backdrop {
+    padding: 8px;
+  }
+
+  .project-modal {
+    max-height: calc(100vh - 16px);
+    max-height: calc(100dvh - 16px);
+  }
+
+  .project-modal-gallery {
+    height: 260px;
+    min-height: 260px;
+  }
+
+  .project-modal-gallery > img {
+    height: 260px;
+    min-height: 260px;
+  }
+
+  .project-modal-details {
+    padding: 28px 18px 35px;
+  }
+}
