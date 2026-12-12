@@ -1234,11 +1234,11 @@ function Home() {
               <span>
                 <strong>Website</strong>
                 <a
-                  href="https://www.duisburgdevelopers.co.ke"
+                  href="https://www.duisburgdeveloperslimited.com"
                   target="_blank"
                   rel="noreferrer"
                 >
-                  www.duisburgdevelopers.co.ke
+                  www.duisburgdeveloperslimited.com
                 </a>
               </span>
             </div>
