@@ -599,7 +599,7 @@ function Home() {
             <p>
               Duisburg Developers Ltd is a Kenyan Incorporated Company
               and locally owned. The company offers Engineering
-              Construction (Design & Build) and Construction Project
+              Construction (Design & Build services) and Construction Project
               Management.
             </p>
 
